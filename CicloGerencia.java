@@ -1,6 +1,6 @@
 import java.util.ArrayList;
 
-public class GerenciaCiclo {
+public class CicloGerencia {
     private ArrayList<Ciclo> ciclos = new ArrayList<>();
 
 // ------ MÉTODOS CICLO
